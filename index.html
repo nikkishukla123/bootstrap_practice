@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>bootstrap</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+    <nav class="navbar navbar-expand-md bg-body-tertiary px-3">
+        <div class="container-fluid">
+            <a class="navbar-brand" href="#">Brand Name</a>
+            <button class="navbar-toggler"  type="button" data-bs-toggle="collapse"><span class="navbar-toggler-icon"></span> <!--thi comes only when toggling-->
+            </button> 
+            <div class="collapse navbar-collapse" id="navbarNavAltMarkup">
+              <a class="nav-link active" href="#">Home</a>
+              <a class="nav-link" href="#">Contact</a>
+              <a class="nav-link" href="#">About Us</a>
+           </div>
+           <!--adding form element-->
+           <form class="d-flex" role="search">
+            <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search"/>
+            <button class="btn btn-outline-success" type="submit">Search</button>
+          </form>
+
+
+        </div>
+      </nav>
+
+     <!--card-->
+<div class="card"   style="width: 18rem;" >
+    <img src= "image.png" alt="camera">
+    <div class="card-body">
+        <h5 class="card-title">Card title</h5>
+        <p class="card-text">camera are very good with 200 pixels</p>
+        <a href="#" class="btn btn-primary">Go somewhere</a>
+
+
+    </div>
+</div>
+         <!--container-->
+
+    <!-- <div class="container-sm">100% wide until small breakpoint</div>
+<div class="container-md">100% wide until medium breakpoint</div>
+<div class="container-lg">100% wide until large breakpoint</div>
+<div class="container-xl">100% wide until extra large breakpoint</div>
+<div class="container-xxl">100% wide until extra extra large breakpoint</div> -->
+<!--button-->
+<button type="button" class="btn btn-primary">Primary</button>
+<button type="button" class="btn btn-secondary">Secondary</button>
+<button type="button" class="btn btn-success">Success</button>
+ <!--button can be take in anchor tag form-->
+ <a class="btn btn-primary" href="#" role="button">google</a>
+ <!--outline button-->
+ <button type="button" class="btn btn-outline-info">Info</button>
+<!--badges-->
+<h1>there is new message! <span class="badge text-bg-secondary">New</span></h1>
+
+<button type="button" class="btn btn-primary rounded-pill">
+    messages <span class="badge text-bg-danger" >4+</span>
+  </button>
+<br><br><br>
+<!--button group : grouping the button in one line-->
+
+<div class="btn-group">
+    <button type="button" class="btn btn-outline-primary">Left</button>
+  <button type="button" class="btn btn-success ">Middle</button>
+  <button type="button" class="btn btn-danger">Right</button>
+   
+<!--alerts-->
+<br> <br>
+<div class="alert alert-warning alert-dismissible fade show" role="alert">
+    <strong>Holy guacamole!</strong> when you click text gone
+    <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Close"></button>
+  </div>
+
+</div>
+ <!--grid dmo-->
+<div class="container">
+<h2>grid system</h2>
+<div class="row">
+  <div class="col bg-success">one</div>
+  <div class="col bg-danger">two</div>
+</div>
+</div>
+
+<br>
+
+  <div class="row">
+    <div class="col bg-success">one</div>
+    <div class="col bg-danger">two</div>
+    <div class="col bg-success">three</div>
+  </div>
+  
+<br> <br> <br> <br> <br> <h1>FORM DEMO</h1> <br>  <br> <br> <br>
+<!-- fom control -->
+   
+   <br> <br> <br>
+<div class="mb-3">
+  <label for="email" class="form-label">Email address</label>
+  <input type="email" class="form-control" id="email" placeholder="name@example.com">
+</div>
+<div class="mb-3">
+  <label for="password" class="form-label">password</label>
+  <input type="password" class="form-control" id="password" placeholder="pass pleasw">
+  <br>
+  // large size textarea
+  <input class="form-control form-control-lg" type="text" placeholder=".form-control-lg" aria-label=".form-control-lg example">
+
+</div>
+    <!--  form select -->
+<div class="mb-3">
+  <select class="form-select form-select-lg mb-3" >
+   <option selected>select the city</option>
+   <option value="1">mumbai</option>
+   <option value="2">pune</option>
+   <option value="3">banglore</option>
+  </select>
+</div>
+
+<!-- check box-->
+
+<div class="mb-3">
+  <input type="checkbox" id="agrreb" class="form-check-input"> 
+  <label for="agrreb" class="form-check-label">agree</label>
+</div>
+
+<div class="form-check form-switch">
+  <input class="form-check-input" type="checkbox" role="switch" id="switchCheckDefault">
+  <label class="form-check-label" for="switchCheckDefault">Default switch checkbox input</label>
+</div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+</body>
+</html>
